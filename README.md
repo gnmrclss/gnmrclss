@@ -14,7 +14,7 @@ A Gantt planner that zooms from a full year down to 15 minutes. No server, no de
 
 **Piatto Pronto** (private, in development)
 
-A meal planning app built around the diet you already follow.
+A meal planning app built around the diet you already follow. It also has a gym mode: workout plans, set and weight logging, a 3D anatomy model, and plans sent by your personal trainer.
 
 ### What I work with
 
