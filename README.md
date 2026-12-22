@@ -6,7 +6,7 @@ Cyber Security Specialist in Rome. By day I work on GRC and IT compliance; the r
 
 **[APSIS](https://github.com/gnmrclss/APSIS)** ([live](https://gnmrclss.github.io/APSIS/))
 
-A Star Citizen companion for mining, ships and crafting. One HTML file, works offline, ten languages.
+A Star Citizen companion with 3D galaxy and system maps, quantum routes, mining, crafting and 295 ships. Load RSI's official Fan Kit and 50 of them open in 3D. One HTML file, ten languages, works offline except for the ship photos.
 
 **[Realm Gantt Studio](https://github.com/gnmrclss/realm-roadmap)** ([live](https://gnmrclss.github.io/realm-roadmap/))
 
