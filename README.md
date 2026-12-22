@@ -22,7 +22,7 @@ A meal planning app built around the diet you already follow. It also has a gym 
 
 **[Toolbox](https://github.com/gnmrclss/toolbox)** ([live](https://gnmrclss.github.io/toolbox/))
 
-Small web tools and packages I built because I needed them: race strategy, a flight panel, a PC build guide, a motion kit and a photo cutout.
+Small packages from my own projects: spring animations for interfaces, and photo cutouts done in the browser.
 
 **[HUD Lab](https://github.com/gnmrclss/hud-lab)**
 
