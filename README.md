@@ -1,0 +1,27 @@
+# Hi, I'm Gianmarco
+
+Cyber Security Specialist in Rome. By day I work on GRC and IT compliance; the rest of the time I build tools, bots and games.
+
+### Projects
+
+**[APSIS](https://github.com/gnmrclss/APSIS)** ([live](https://gnmrclss.github.io/APSIS/))
+
+A Star Citizen companion for mining, ships and crafting. One HTML file, works offline, ten languages.
+
+**[Realm Gantt Studio](https://github.com/gnmrclss/realm-roadmap)** ([live](https://gnmrclss.github.io/realm-roadmap/))
+
+A Gantt planner that zooms from a full year down to 15 minutes. No server, no dependencies. Built for the Realm Reborn dev team.
+
+**Piatto Pronto** (private, in development)
+
+A meal planning app built around the diet you already follow.
+
+### What I work with
+
+**Security:** ServiceNow IRM, SailPoint Identity Security Cloud, GDPR, DORA, NIS2, ISO 27001, NIST CSF
+
+**Code:** JavaScript, Node.js, Express, Sequelize, SQLite, HTML/CSS
+
+### Certifications
+
+SailPoint Identity Security Engineer, Administrator and Leader · Fortinet NSE 1
